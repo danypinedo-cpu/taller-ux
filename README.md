@@ -2,7 +2,7 @@
  
 Formulario de inscripcion redisenado aplicando principios de UX/UI.
  
-Pagina publicada: https://danypinedo-cpu/taller-ux/
+agina publicada: https://danypinedo-cpu.github.io/taller-ux/
  
 ## Cambios aplicados
  
